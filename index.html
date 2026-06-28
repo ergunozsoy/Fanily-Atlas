@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YAMA Family Patterns · Aile Örüntüleri Atlası</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <div class="brand">
+        <span class="logo">Y</span>
+        <div>
+          <strong>YAMA Family Patterns</strong>
+          <small>Aile Örüntüleri Atlası</small>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <button class="ghost" data-scroll="concepts">Kavramlar</button>
+        <button class="ghost" data-scroll="analysis">Analiz</button>
+        <button class="primary" data-scroll="selfcheck">Kendini Tara</button>
+      </div>
+    </nav>
+
+    <section class="hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Aile · Dil · Pragmatik · Kuşaklar</p>
+        <h1>Aileden gelen görünmez kalıpları anlamak için bir analiz atlası.</h1>
+        <p class="lead">
+          Bu uygulama aile dizilimi fikrini doğrudan terapi olarak uygulamaz; aile içi dil, yüz tehdidi,
+          rol dağılımı, tekrar eden davranışlar ve kuşaklar arası aktarım kalıplarını düşünmek için bilimsel
+          ve eleştirel bir çerçeve sunar.
+        </p>
+        <div class="hero-buttons">
+          <button class="primary large" data-scroll="selfcheck">Analize Başla</button>
+          <button class="secondary large" data-scroll="map">Aile Haritasını Gör</button>
+        </div>
+      </div>
+      <div class="orbit-card" aria-label="Aile örüntüleri görseli">
+        <div class="orbit center">Ben</div>
+        <div class="orbit item i1">Dil</div>
+        <div class="orbit item i2">Rol</div>
+        <div class="orbit item i3">Yüz</div>
+        <div class="orbit item i4">Travma</div>
+        <div class="orbit item i5">Partner</div>
+        <div class="orbit item i6">Kuşak</div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="notice">
+      <strong>Önemli not:</strong> Bu uygulama tanı koymaz, terapi yerine geçmez ve kriz durumlarında profesyonel destek ihtiyacını ortadan kaldırmaz. Amaç, aile iletişimi ve davranış örüntülerini fark etmeye yardımcı olmaktır.
+    </section>
+
+    <section id="concepts" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Bilimsel çerçeve</p>
+        <h2>Kavramlar</h2>
+        <p>Aile dizilimi etrafındaki iddiaları, psikoloji ve dilbilim açısından daha dikkatli okumak için temel kavramlar.</p>
+      </div>
+      <div id="conceptGrid" class="grid cards"></div>
+    </section>
+
+    <section id="map" class="section split">
+      <div>
+        <p class="eyebrow">Aile haritası</p>
+        <h2>Kim, hangi rolü taşıyor?</h2>
+        <p>
+          Aile içinde herkesin açık veya örtük bir rolü olabilir: susan kişi, haklı çıkan kişi, arabulucu,
+          suçlanan çocuk, fedakâr figür, kontrol eden ebeveyn. Bu roller zamanla kişinin ilişki diline yerleşebilir.
+        </p>
+      </div>
+      <div class="family-map">
+        <div class="node n-main">Ben</div>
+        <div class="node">Anne</div>
+        <div class="node">Baba</div>
+        <div class="node">Kardeş</div>
+        <div class="node">Büyükanne</div>
+        <div class="node">Büyükbaba</div>
+        <div class="node">Partner</div>
+      </div>
+    </section>
+
+    <section id="analysis" class="section dark-panel">
+      <div class="section-head">
+        <p class="eyebrow">Örüntü laboratuvarı</p>
+        <h2>Tekrar eden davranış ve dil kalıpları</h2>
+        <p>Bir kalıbı seçin; olası psikolojik işlevini, ilişkide nasıl görünebileceğini ve düşünme sorularını görün.</p>
+      </div>
+      <div class="toolbar">
+        <input id="searchInput" type="search" placeholder="Örn. suçlama, susma, haklı çıkma, yüz tehdidi..." />
+        <select id="categoryFilter">
+          <option value="all">Tüm kategoriler</option>
+          <option value="dil">Dil ve yüz tehdidi</option>
+          <option value="davranis">Davranış</option>
+          <option value="rol">Aile rolü</option>
+          <option value="iliski">Partner ilişkisi</option>
+        </select>
+      </div>
+      <div id="patternGrid" class="grid pattern-grid"></div>
+    </section>
+
+    <section id="selfcheck" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Kendi kendine analiz</p>
+        <h2>Aile dilini ve ilişki kalıplarını tara</h2>
+        <p>Bu bölüm cevapları kaydetmez. Sorular farkındalık amaçlıdır.</p>
+      </div>
+      <div id="questionList" class="question-list"></div>
+      <div class="reflection-box">
+        <label for="reflection">Kısa notlarım</label>
+        <textarea id="reflection" rows="7" placeholder="Ailemde tekrar eden cümleler, suskunluklar, roller, partnerime taşıdığım kalıplar..."></textarea>
+        <div class="button-row">
+          <button id="downloadBtn" class="primary">Notları İndir</button>
+          <button id="clearBtn" class="secondary">Temizle</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>YAMA Family Patterns · Eleştirel aile örüntüleri ve pragmatik analiz aracı</p>
+    <p>Terapi değildir. Eğitim, farkındalık ve araştırma amacıyla tasarlanmıştır.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
