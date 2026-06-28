@@ -112,3 +112,27 @@ footer { padding: 34px clamp(18px, 4vw, 64px) 54px; color: var(--muted); border-
   .orbit-card { min-height: 360px; }
   .toolbar { flex-direction: column; }
 }
+.language-switch {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid var(--line);
+}
+.lang-btn {
+  border-radius: 999px;
+  padding: 8px 10px;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 900;
+  letter-spacing: .04em;
+}
+.lang-btn.active {
+  background: var(--gold);
+  color: #21180c;
+}
+@media (max-width: 560px) {
+  .nav-actions { width: 100%; justify-content: flex-start; }
+  .language-switch { order: -1; }
+}
